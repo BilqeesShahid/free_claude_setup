@@ -1,4 +1,4 @@
-# Windows 10-friendly step-by-step setup for Free Claude Code Router with Gemini
+# ✅ Windows 10-friendly step-by-step setup for Free Claude Code Router with Gemini
 
 **Step 1: Install the tools**
 
@@ -70,7 +70,7 @@ Replace **YOUR_KEY_HERE** with your actual Gemini API key.
 [System.Environment]::SetEnvironmentVariable('GOOGLE_API_KEY', 'YOUR_KEY_HERE', 'User')
 ```
 
-# **Important: **
+**Important:**
 - you can also add api_key in config.json file hardcoded by opening it manually in vs code.
 - Close all PowerShell windows and reopen them for the key to take effect.
 
@@ -108,5 +108,6 @@ ccr code
 ```
 
 ![claude](./claude.jpg) 
+
 
 
